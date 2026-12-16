@@ -6,16 +6,6 @@ I enjoy learning how computer systems, networks, and digital security work from 
 
 ---
 
-### Tech & Learning Badges
-
-![Cardano](https://shields.io)
-![Haskell](https://shields.io)
-![CompTIA A+](https://shields.io)
-![Linux](https://shields.io)
-![GitHub](https://shields.io)
-
----
-
 ### Current Focus & Certifications
 
 * 🎓 **Cardano Blockchain Certified Associate (CBCA)** — *Cardano Foundation (Passed)*
